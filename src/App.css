@@ -1,38 +1,171 @@
-.App {
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  background-color: #d9d9d9;
+  color: #1c1c1c;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #d90429;
+}
+
+a {
+  color: #1c1c1c;
+  text-decoration: none;
+}
+
+button {
+  background-color: #d90429;
+  color: white;
+  border: none;
+  padding: 0.7em 1.5em;
+  margin-top: 0.5em;
+  font-size: 1em;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover,
+a:focus,
+button:focus {
+  background-color: #a2021e;
+  outline: 2px solid #333;
+}
+
+header {
+  background: linear-gradient(to right, #e0e0e0, #cfcfcf);
+  text-align: center;
+  padding: 2em 1em;
+  border-bottom: 3px solid #d90429;
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 0.3em;
+}
+
+nav {
+  background-color: #c2c2c2;
+  padding: 1em 0;
+  text-align: center;
+  border-bottom: 2px solid #b3b3b3;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 1.5em;
+}
+
+nav a {
+  font-weight: bold;
+  font-size: 1.1em;
+  transition: color 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus {
+  color: #d90429;
+  text-decoration: underline;
+}
+
+main {
+  padding: 2em;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+section {
+  background-color: #e6e6e6;
+  display: inline-block;
+  margin: 1em;
+  padding: 1.5em;
+  border-radius: 10px;
+  width: 280px;
+  vertical-align: top;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+section img {
+  border-radius: 8px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 1em;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+section p {
+  font-size: 0.95em;
+  margin: 0.5em 0 1em;
+  color: #333;
+}
+
+#contato {
+  background-color: #d1d1d1;
+  padding: 2em;
+  margin-top: 2em;
+  text-align: center;
+  border-top: 2px solid #bdbdbd;
+}
+
+form {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 1em;
+  max-width: 400px;
+  margin: auto;
 }
 
-.App-link {
-  color: #61dafb;
+label {
+  align-self: flex-start;
+  margin-left: 1em;
+  color: #222;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+input, textarea {
+  width: 90%;
+  padding: 0.7em;
+  border-radius: 5px;
+  border: 1px solid #999;
+  background-color: #f9f9f9;
+  color: #1c1c1c;
+  font-size: 1em;
+}
+
+input:focus, textarea:focus {
+  border-color: #d90429;
+  outline: 2px solid #d90429;
+}
+
+footer {
+  background-color: #c4c4c4;
+  text-align: center;
+  padding: 1.5em 0;
+  border-top: 3px solid #d90429;
+  font-size: 0.9em;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  section {
+    width: 90%;
   }
-  to {
-    transform: rotate(360deg);
+
+  nav li {
+    display: block;
+    margin: 0.8em 0;
+  }
+
+  h1 {
+    font-size: 2em;
   }
 }
